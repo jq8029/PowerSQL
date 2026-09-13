@@ -21,6 +21,7 @@ import com.jqtools.powersql.constants.Constants;
 import com.jqtools.powersql.db.DatabaseData;
 import com.jqtools.powersql.db.H2Data;
 import com.jqtools.powersql.db.MySQLData;
+import com.jqtools.powersql.db.PostgresData;
 import com.jqtools.powersql.log.MessageLogger;
 import com.jqtools.powersql.obj.DataTable;
 import com.jqtools.powersql.obj.DataToolBar;
@@ -197,6 +198,8 @@ public class DBTools {
 			return new H2Data();
 		} else if (Constants.DB_MYSQL.equals(dbName)) {
 			return new MySQLData();
+		} else if (Constants.DB_POSTGRES.equals(dbName)) {
+			return new PostgresData();
 		}
 
 		return null;

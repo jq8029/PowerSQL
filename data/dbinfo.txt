@@ -1,7 +1,7 @@
 #
 # Connections
 #
-connections     = 2
+connections     = 3
 
 #
 # Connection 01
@@ -24,3 +24,14 @@ connections     = 2
 02_jar               = libs/mysql-connector-j-9.1.0.jar
 02_url               = jdbc:mysql://localhost:3306/
 02_db_name           = MySQL
+
+#
+# Connection 03
+#
+03_name              = Postgres
+03_user              = postgres
+03_pwd               = postgres
+03_driver            = org.postgresql.Driver
+03_jar               = libs/postgresql-42.7.13.jar
+03_url               = jdbc:postgresql://localhost:5432/postgres
+03_db_name           = Postgres
