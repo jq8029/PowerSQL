@@ -12,7 +12,7 @@ connections     = 3
 01_driver            = org.h2.Driver
 01_jar               = libs/h2-2.2.224.jar
 01_url               = jdbc:h2:file:C:\\Temp\\H2\\test.h2.db
-01_db_name           = H2
+01_db_name           = com.jqtools.powersql.db.H2Data
 
 #
 # Connection 02
@@ -23,7 +23,7 @@ connections     = 3
 02_driver            = com.mysql.cj.jdbc.Driver
 02_jar               = libs/mysql-connector-j-9.1.0.jar
 02_url               = jdbc:mysql://localhost:3306/
-02_db_name           = MySQL
+02_db_name           = com.jqtools.powersql.db.MySQLData
 
 #
 # Connection 03
@@ -34,4 +34,4 @@ connections     = 3
 03_driver            = org.postgresql.Driver
 03_jar               = libs/postgresql-42.7.13.jar
 03_url               = jdbc:postgresql://localhost:5432/postgres
-03_db_name           = Postgres
+03_db_name           = com.jqtools.powersql.db.PostgresData
