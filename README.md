@@ -64,7 +64,7 @@ One of the main goals of this project is to allow users to integrate virtually a
 
 Instead of building database-specific logic directly into the core application, each database is implemented through an independent adapter.
 
-### Configuration Parameters
+Users can add support for new database systems simply by adding a database configuration entry to `data/dbinfo.txt`, without modifying the core application.
 
 | Parameter | Description | Example |
 |---|---|---|
