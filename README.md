@@ -1,6 +1,10 @@
 # PwerSQL
 
-PwerSQL is a universal database management tool designed to manage different database systems through a unified interface. It is designed to run on multiple operating systems, including Windows, Linux, and macOS. With a modular and extensible architecture, users and third-party developers can integrate new database systems by implementing custom database interfaces, without modifying the core application.
+PwerSQL is a universal, cross-platform database management tool designed to manage multiple database systems through a unified interface.
+
+It runs on major operating systems, including Windows, Linux, and macOS.
+
+Built with a modular and extensible architecture, PwerSQL allows users and third-party developers to integrate new database systems through custom database interfaces and configuration files, without modifying the core application.
 
 ## Features
 
