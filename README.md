@@ -64,20 +64,6 @@ One of the main goals of this project is to allow users to integrate virtually a
 
 Instead of building database-specific logic directly into the core application, each database is implemented through an independent adapter.
 
-### Configuration Example
-
-The following example demonstrates how to add a MySQL database:
-
-```properties
-02_name=MySQL
-02_user=root
-02_pwd=root
-02_driver=com.mysql.cj.jdbc.Driver
-02_jar=libs/mysql-connector-j-9.1.0.jar
-02_url=jdbc:mysql://localhost:3306/
-02_db_name=com.jqtools.powersql.db.MySQLData
-```
-
 ### Configuration Parameters
 
 | Parameter | Description | Example |
